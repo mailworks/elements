@@ -13,7 +13,8 @@
     "@ory/nextjs": "*",
     "next": "15.5.15",
     "react": "^18",
-    "react-dom": "^18"
+    "react-dom": "^18",
+    "@csrf-armor/nextjs": "^1.4.1"
   },
   "devDependencies": {
     "@types/node": "^22.15.0",
